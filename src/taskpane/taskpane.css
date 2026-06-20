@@ -1,0 +1,310 @@
+/* Claude-in-Word Task Pane 样式 */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e0e0e0;
+  background: #1a1a2e;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 应用布局 */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e94560;
+}
+
+/* Agent 选择器 */
+.agent-selector {
+  display: flex;
+  gap: 6px;
+  background: #0f3460;
+  padding: 3px;
+  border-radius: 6px;
+}
+
+.agent-selector button {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #aaa;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.agent-selector button.active {
+  background: #e94560;
+  color: #fff;
+}
+
+/* 聊天容器 */
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-hint {
+  color: #888;
+  font-size: 13px;
+  padding: 16px;
+  background: #16213e;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.chat-hint ul {
+  text-align: left;
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+
+.chat-hint li {
+  margin: 4px 0;
+}
+
+.quick-prompt-btn {
+  background: transparent;
+  border: 1px solid #0f3460;
+  color: #a0c4ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.quick-prompt-btn:hover {
+  background: #0f3460;
+}
+
+/* 消息气泡 */
+.message {
+  padding: 10px 14px;
+  border-radius: 10px;
+  max-width: 90%;
+  word-break: break-word;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.message-user {
+  align-self: flex-end;
+  background: #0f3460;
+  color: #fff;
+}
+
+.message-assistant {
+  align-self: flex-start;
+  background: #16213e;
+  color: #e0e0e0;
+  border: 1px solid #0f3460;
+}
+
+.message-agent {
+  display: block;
+  font-size: 11px;
+  color: #e94560;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.message-error {
+  align-self: center;
+  background: #3a1c1c;
+  color: #ff6b6b;
+  font-size: 12px;
+}
+
+.message-content {
+  white-space: pre-wrap;
+}
+
+/* 代码块 */
+.code-block {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 8px 0;
+  overflow-x: auto;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 12px;
+  color: #c9d1d9;
+}
+
+.code-block.doc-commands {
+  border-color: #e94560;
+}
+
+/* 输入栏 */
+.chat-input-bar {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #16213e;
+  border-top: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+.chat-input {
+  flex: 1;
+  resize: none;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.chat-input:focus {
+  border-color: #e94560;
+}
+
+.chat-input::placeholder {
+  color: #666;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.btn-send {
+  background: #e94560;
+  color: #fff;
+}
+
+.btn-send:hover {
+  background: #ff6b81;
+}
+
+.btn-send:disabled {
+  background: #5a2a35;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #e94560;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #ff6b81;
+}
+
+.btn-secondary {
+  background: #0f3460;
+  color: #a0c4ff;
+}
+
+.btn-secondary:hover {
+  background: #1a4a7a;
+}
+
+/* 指令确认栏 */
+.command-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #16213e;
+  border-top: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+.command-bar span {
+  flex: 1;
+  font-size: 12px;
+  color: #a0c4ff;
+}
+
+/* 打字指示器 */
+.typing-indicator {
+  display: flex;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.typing-indicator span {
+  width: 6px;
+  height: 6px;
+  background: #888;
+  border-radius: 50%;
+  animation: typing 1.4s infinite ease-in-out both;
+}
+
+.typing-indicator span:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes typing {
+  0%,
+  80%,
+  100% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
