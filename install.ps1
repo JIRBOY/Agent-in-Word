@@ -1,4 +1,4 @@
-# Claude-in-Word 安装脚本 (Windows PowerShell)
+# Agent-in-Word 安装脚本 (Windows PowerShell)
 # 使用方法: 右键 -> 使用 PowerShell 运行，或在终端执行: .\install.ps1
 
 param(
@@ -9,7 +9,7 @@ param(
 $ErrorActionPreference = "Stop"
 $ProjectRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 
-Write-Host "🤖 Claude-in-Word 安装向导" -ForegroundColor Cyan
+Write-Host "🤖 Agent-in-Word 安装向导" -ForegroundColor Cyan
 Write-Host "==========================" -ForegroundColor Cyan
 Write-Host ""
 
@@ -97,7 +97,7 @@ try {
     New-Item -Path "$regPath\$catalogId" -Force | Out-Null
     Set-ItemProperty -Path "$regPath\$catalogId" -Name "Url" -Value $catalogPath -Force
     Set-ItemProperty -Path "$regPath\$catalogId" -Name "Id" -Value $catalogId -Force
-    Set-ItemProperty -Path "$regPath\$catalogId" -Name "DisplayName" -Value "Claude-in-Word" -Force
+    Set-ItemProperty -Path "$regPath\$catalogId" -Name "DisplayName" -Value "Agent-in-Word" -Force
 
     Write-Host "  ✓ 已注册受信任加载项目录" -ForegroundColor Green
 } catch {
@@ -115,7 +115,7 @@ Write-Host ""
 Write-Host "在 Word 中加载插件:" -ForegroundColor Cyan
 Write-Host "  1. 打开 Word" -ForegroundColor White
 Write-Host "  2. 插入 -> 我的加载项 -> 共享文件夹" -ForegroundColor White
-Write-Host "  3. 选择 Claude-in-Word" -ForegroundColor White
+Write-Host "  3. 选择 Agent-in-Word" -ForegroundColor White
 Write-Host "  4. Ribbon 上会出现 '🤖 Claude' 选项卡" -ForegroundColor White
 Write-Host ""
 Write-Host "如果未显示在共享文件夹中:" -ForegroundColor Yellow

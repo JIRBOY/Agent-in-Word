@@ -20,7 +20,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>🤖 Claude-in-Word</h1>
+        <h1>🤖 Agent-in-Word</h1>
         <AgentSelector value={agent} onChange={setAgent} />
       </header>
 

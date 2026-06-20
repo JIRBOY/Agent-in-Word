@@ -1,4 +1,4 @@
-# Claude-in-Word
+# Agent-in-Word
 
 > Word 插件 + 本地 AI Agent 桥接方案。插件本身不含 AI 逻辑，仅提供 UI 和文档操作接口，所有智能任务委托给本机安装的 Claude Code / Codex CLI。
 
@@ -59,7 +59,7 @@
 ## 📁 项目结构
 
 ```
-Claude-in-Word/
+Agent-in-Word/
 ├── scripts/
 │   └── install.js           # Node.js 跨平台安装向导
 ├── src/
@@ -157,7 +157,7 @@ npm start
 4. 点击 **添加新目录**，选择本项目文件夹
 5. 勾选 **显示在菜单中**，点击确定
 6. 重启 Word → **插入** → **我的加载项** → **共享文件夹**
-7. 选择 "Claude-in-Word" 并添加
+7. 选择 "Agent-in-Word" 并添加
 8. Ribbon 上出现 **🤖 Claude** 选项卡
 
 ### macOS 桌面版

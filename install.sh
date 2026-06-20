@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Claude-in-Word 安装脚本 (macOS / Linux)
+# Agent-in-Word 安装脚本 (macOS / Linux)
 # 使用方法: ./install.sh
 
 set -e
 
 PROJECT_ROOT="$(cd "$(dirname "$0")" && pwd)"
 
-echo "🤖 Claude-in-Word 安装向导"
+echo "🤖 Agent-in-Word 安装向导"
 echo "=========================="
 echo ""
 
@@ -68,7 +68,7 @@ echo "【macOS 桌面版】"
 echo "1. 将 manifest.xml 复制到 Word 加载项目录:"
 echo "   ~/Library/Containers/com.microsoft.Word/Data/Documents/wef/"
 echo "2. 打开 Word → 插入 → 我的加载项"
-echo "3. 选择 Claude-in-Word 并添加"
+echo "3. 选择 Agent-in-Word 并添加"
 echo ""
 echo "【Office 网页版】"
 echo "1. 打开 Word 网页版 → 插入 → Office 加载项"

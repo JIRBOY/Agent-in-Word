@@ -1,4 +1,4 @@
-# Claude-in-Word
+# Agent-in-Word
 
 Word 插件 + 本地 AI Agent 桥接方案。插件本身不含 AI 逻辑，仅提供 UI 和文档操作接口，所有智能任务委托给本机安装的 Claude Code / Codex CLI。
 
@@ -50,7 +50,7 @@ Word 插件 + 本地 AI Agent 桥接方案。插件本身不含 AI 逻辑，仅�
 ## 项目结构
 
 ```
-Claude-in-Word/
+Agent-in-Word/
 ├── CLAUDE.md
 ├── src/
 │   ├── taskpane/           # Task Pane 聊天 UI (React)

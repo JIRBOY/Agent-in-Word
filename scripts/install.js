@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Claude-in-Word 安装脚本
+ * Agent-in-Word 安装脚本
  *
  * 功能：
  * 1. 检查环境依赖
@@ -45,7 +45,7 @@ function checkCommand(cmd) {
 }
 
 log('╔══════════════════════════════════════╗', 'cyan');
-log('║    Claude-in-Word 安装向导          ║', 'cyan');
+log('║    Agent-in-Word 安装向导          ║', 'cyan');
 log('╚══════════════════════════════════════╝', 'cyan');
 log('');
 
@@ -129,7 +129,7 @@ if (isWindows) {
   log('4. 选择文件夹: ' + rootDir);
   log('5. 勾选"显示在菜单中"，点击确定');
   log('6. 重启 Word → 插入 → 我的加载项 → 共享文件夹');
-  log('7. 选择 "Claude-in-Word" 并添加');
+  log('7. 选择 "Agent-in-Word" 并添加');
 } else if (isMac) {
   log('【macOS / Office 桌面版】', 'bold');
   log('');

@@ -8,9 +8,9 @@
 
   <Id>claude-in-word-addin</Id>
   <Version>1.0.0</Version>
-  <ProviderName>Claude-in-Word</ProviderName>
+  <ProviderName>Agent-in-Word</ProviderName>
   <DefaultLocale>zh-CN</DefaultLocale>
-  <DisplayName DefaultValue="Claude-in-Word" />
+  <DisplayName DefaultValue="Agent-in-Word" />
   <Description DefaultValue="AI 智能排版助手，桥接 Claude Code / Codex" />
   <IconUrl DefaultValue="https://localhost:5173/assets/icon-32.png" />
   <HighResolutionIconUrl DefaultValue="https://localhost:5173/assets/icon-80.png" />
@@ -101,7 +101,7 @@
         <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://learn.microsoft.com/office/dev/add-ins/" />
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="GetStarted.Title" DefaultValue="启动 Claude-in-Word" />
+        <bt:String id="GetStarted.Title" DefaultValue="启动 Agent-in-Word" />
         <bt:String id="ClaudeTab.Label" DefaultValue="🤖 Claude" />
         <bt:String id="ClaudeGroup.Label" DefaultValue="智能助手" />
         <bt:String id="OpenChat.Label" DefaultValue="打开聊天" />

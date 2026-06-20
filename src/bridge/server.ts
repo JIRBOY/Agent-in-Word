@@ -147,7 +147,7 @@ wss.on('connection', (ws) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`[bridge] Claude-in-Word bridge running on http://localhost:${PORT}`);
+  console.log(`[bridge] Agent-in-Word bridge running on http://localhost:${PORT}`);
   console.log(`[bridge] WebSocket at ws://localhost:${PORT}/ws`);
   console.log(`[bridge] CORS origin: ${CORS_ORIGIN}`);
   console.log(`[bridge] Available agents: ${detectAvailableAgents().join(', ')}`);
